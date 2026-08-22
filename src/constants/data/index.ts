@@ -104,27 +104,6 @@ export const PROJECTS: Project[] = [
     link: "https://fitr-web.vercel.app/login",
   },
   {
-    tag: "Finances",
-    title: "Cashly",
-    client: "US Based",
-    problem: "Manual financial tracking led to errors and inefficiencies",
-    solution: "Automated financial tracking system with real-time insights",
-    result:
-      "Reduced errors by 40% and improved financial management efficiency",
-    link: "https://cashly.hearti.me",
-  },
-  {
-    tag: "Automation",
-    title: "Midnight Panel",
-    client: "US Based",
-    problem:
-      "Manual scheduling and notifications led to missed appointments and inefficiencies",
-    solution: "Automated scheduling and notification system",
-    result:
-      "Reduced missed appointments by 30% and improved scheduling efficiency",
-    link: "https://midnightpanel.com",
-  },
-  {
     tag: "Cafe",
     title: "Beans N' Steams Cafe",
     client: "Local Business",
